@@ -4,7 +4,7 @@
     "type": "split",
     "children": [
       {
-        "id": "fe759c54755c1d3d",
+        "id": "612c5543935d0a49",
         "type": "tabs",
         "children": [
           {
@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-Redes/1.6-Enderecamento dinamico com DHCP/Sem título.md",
+                "file": "1-Redes/1.6-Gateways para outras redes/1.6.1 Limetes de rede.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Sem título"
+              "title": "1.6.1 Limetes de rede"
             }
           }
         ]
@@ -83,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 298.5
+    "width": 300
   },
   "right": {
     "id": "f6e39caeaf89f785",
@@ -191,25 +191,35 @@
   },
   "active": "fd8bd547f36b3af6",
   "lastOpenFiles": [
-    "1-Redes/1.3-IPv4 Segmentos de Redes/1.3.2 Tipos de Rede.md",
-    "1-Redes/1.6-Enderecamento dinamico com DHCP/Sem título.md",
-    "1-Redes/1.3-IPv4 Segmentos de Redes/1.3.1 Casts.md",
-    "1-Redes/1.2-Camada de Acesso/1.2.2 Camadas de Acesso.md",
-    "1-Redes/1.5-Formatos e regras de enderecamento IPv6/1.5.2 Enderecamento IPv6.md",
-    "1-Redes/1.5-Formatos e regras de enderecamento IPv6/1.5.1 Necessidade do IPv6.md",
+    "2-Comandos Linux Cyber/Comandos.md",
+    "Arquivos temporarios.md",
+    "3-Principios cyber/3.2 Habilidades de Pesquisa.md",
+    "3-Principios cyber/3.1 O que fazer em um ataque.md",
+    "3-Principios cyber",
+    "1-Redes/1.6-Gateways para outras redes/1.6.1 Limetes de rede.md",
+    "1-Redes/1.6-Gateways para outras redes",
     "1-Redes/1.3-IPv4 Segmentos de Redes/1.3.3 Enderecamento classful legado.md",
-    "1-Redes/1.2-Camada de Acesso/1.2.1 Encapsulamento e o quadro Enthernet.md",
+    "2-Comandos Linux Cyber",
+    "1-Redes/1.3-IPv4 Segmentos de Redes/1.3.2 Tipos de Rede.md",
+    "1-Redes/1.5-Enderecamento dinamico com DHCP/1.5.1 Enderecamento estatico e dinamico.md",
+    "1-Redes/1.3-IPv4 Segmentos de Redes/1.3.1 Casts.md",
+    "1-Redes/1.4-Formatos e regras de enderecamento IPv6/1.5.1 Necessidade do IPv6.md",
+    "1-Redes/1.4-Formatos e regras de enderecamento IPv6/1.5.2 Enderecamento IPv6.md",
+    "1-Redes/1.3-IPv4 Segmentos de Redes/1.3.4 Segmentos de redes.md",
+    "1-Redes/1.5-Enderecamento dinamico com DHCP",
+    "1-Redes/1.4-Formatos e regras de enderecamento IPv6",
+    "1-Redes/1.4-Formatos",
+    "Imagens",
+    "Imagens/Pasted image 20261215130002.png",
     "1-Redes/1.1-Protocolos de Redes/1.1.2 O Modelo de referencia OSI.md",
     "1-Redes/1.1-Protocolos de Redes/1.1.1 TCP-IP Model.md",
-    "1-Redes/1.6-Enderecamento dinamico com DHCP",
-    "1-Redes/1.5-Formatos e regras de enderecamento IPv6",
+    "1-Redes/1.2-Camada de Acesso/1.2.1 Encapsulamento e o quadro Enthernet.md",
+    "1-Redes/1.2-Camada de Acesso/1.2.2 Camadas de Acesso.md",
     "1-Redes/1.3-IPv4 Segmentos de Redes",
     "1-Redes/1.3-Finalidade de um IPv4",
     "1-Redes/1.2-Camada de Acesso/1.2.2 Encapsulamento.md",
     "1-Redes/1.2-Camada de Acesso",
     "1-Redes/1.2 Camadas de acesso.md",
-    "1-Redes/1.1-Protocolos de Redes",
-    "1-Redes",
     "create a link.md",
     "Welcome.md"
   ]
