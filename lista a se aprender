@@ -1,0 +1,617 @@
+
+# Roadmap de Cybersecurity, Redes e Desenvolvimento
+
+> Objetivo: desenvolver conhecimentos em redes, desenvolvimento de software, infraestrutura, segurança de aplicações, análise de vulnerabilidades e pentest.
+
+# 1. Redes de Computadores
+
+## 1.1. Fundamentos
+- [ ] Modelo OSI e suas 7 camadas
+- [ ] Modelo TCP/IP
+- [ ] Encapsulamento e desencapsulamento
+- [ ] PDU de cada camada
+- [ ] Comunicação Unicast, Broadcast e Multicast
+- [ ] Topologias de rede
+- [ ] LAN, WAN, MAN, PAN e WLAN
+- [ ] Half-duplex e Full-duplex
+- [ ] Ethernet e padrões IEEE 802.3
+- [ ] MTU e MSS
+
+## 1.2. Endereçamento e comunicação
+- [ ] IPv4
+- [ ] IPv6
+- [ ] Endereços públicos e privados
+- [ ] Endereços estáticos e dinâmicos
+- [ ] Máscaras de sub-rede
+- [ ] CIDR
+- [ ] Subnetting
+- [ ] Gateway padrão
+- [ ] Tabelas de roteamento
+- [ ] NAT e PAT
+- [ ] ARP e tabelas MAC
+- [ ] DHCP e DORA
+- [ ] DNS e resolução de nomes
+- [ ] ICMP e ICMPv6
+- [ ] Fragmentação de pacotes
+
+## 1.3. Equipamentos e infraestrutura
+- [ ] Switches
+- [ ] Roteadores
+- [ ] Access Points
+- [ ] Modems
+- [ ] Firewalls
+- [ ] Proxies
+- [ ] Load Balancers
+- [ ] VLANs
+- [ ] Trunking
+- [ ] STP
+- [ ] Roteamento estático
+- [ ] Roteamento dinâmico
+- [ ] OSPF
+- [ ] BGP
+- [ ] VPN
+
+## 1.4. Protocolos de transporte
+- [ ] TCP
+- [ ] UDP
+- [ ] Three-way Handshake
+- [ ] TCP Flags
+- [ ] SYN, ACK, FIN, RST e PSH
+- [ ] Números de sequência e confirmação
+- [ ] Controle de fluxo
+- [ ] Controle de congestionamento
+- [ ] Retransmissão de pacotes
+- [ ] Portas de origem e destino
+- [ ] Sockets
+- [ ] Timeouts
+- [ ] TCP Reset
+
+## 1.5. Protocolos de aplicação
+- [ ] HTTP
+- [ ] HTTPS
+- [ ] DNS
+- [ ] FTP e SFTP
+- [ ] SSH
+- [ ] Telnet
+- [ ] SMTP
+- [ ] POP3
+- [ ] IMAP
+- [ ] SMB
+- [ ] RDP
+- [ ] LDAP
+- [ ] SNMP
+- [ ] NTP
+- [ ] WebSocket
+- [ ] TLS e certificados digitais
+
+# 2. Segurança de Redes
+
+## 2.1. Fundamentos de segurança
+- [ ] Confidencialidade, integridade e disponibilidade (CIA)
+- [ ] Autenticidade
+- [ ] Não repúdio
+- [ ] Princípio do menor privilégio
+- [ ] Defesa em profundidade
+- [ ] Zero Trust
+- [ ] Superfície de ataque
+- [ ] Vetores de ataque
+- [ ] Gestão de riscos
+- [ ] Hardening
+- [ ] Segmentação de redes
+
+## 2.2. Vulnerabilidades e ataques de rede
+- [ ] ARP Spoofing
+- [ ] IP Spoofing
+- [ ] DNS Spoofing
+- [ ] DNS Cache Poisoning
+- [ ] DNS Tunneling
+- [ ] DHCP Starvation
+- [ ] DHCP Spoofing
+- [ ] MAC Flooding
+- [ ] VLAN Hopping
+- [ ] SYN Flood
+- [ ] UDP Flood
+- [ ] ICMP Flood
+- [ ] Man-in-the-Middle (MITM)
+- [ ] Replay Attack
+- [ ] Session Hijacking
+- [ ] Port Scanning
+- [ ] Sniffing
+- [ ] DoS e DDoS
+- [ ] Amplification Attacks
+
+## 2.3. Mecanismos de proteção
+- [ ] Firewall de rede
+- [ ] WAF
+- [ ] IDS
+- [ ] IPS
+- [ ] SIEM
+- [ ] VPN
+- [ ] IPsec
+- [ ] TLS
+- [ ] WPA2 e WPA3
+- [ ] NAC
+- [ ] EDR e XDR
+- [ ] Rate Limiting
+- [ ] Network Access Control
+- [ ] Monitoramento de tráfego
+
+# 3. Sistemas Operacionais e Infraestrutura
+
+## 3.1. Linux
+- [ ] Estrutura de diretórios
+- [ ] Sistema de permissões
+- [ ] Usuários e grupos
+- [ ] Processos e threads
+- [ ] Gerenciamento de serviços
+- [ ] systemd
+- [ ] Gerenciamento de pacotes
+- [ ] Variáveis de ambiente
+- [ ] Bash e Shell Script
+- [ ] SSH
+- [ ] Cron
+- [ ] Logs
+- [ ] Processos de rede
+- [ ] iptables
+- [ ] nftables
+- [ ] UFW
+- [ ] SELinux e AppArmor
+- [ ] Gerenciamento de memória
+- [ ] Gerenciamento de armazenamento
+
+## 3.2. Windows
+- [ ] Arquitetura do Windows
+- [ ] Usuários e grupos
+- [ ] Permissões NTFS
+- [ ] Serviços
+- [ ] Processos
+- [ ] Registro do Windows
+- [ ] PowerShell
+- [ ] Windows Firewall
+- [ ] Event Viewer
+- [ ] Active Directory
+- [ ] Group Policy
+- [ ] LDAP
+- [ ] Kerberos
+- [ ] NTLM
+- [ ] Compartilhamentos SMB
+
+## 3.3. Infraestrutura
+- [ ] Virtualização
+- [ ] Máquinas virtuais
+- [ ] Hypervisors
+- [ ] VMware
+- [ ] VirtualBox
+- [ ] KVM
+- [ ] Docker
+- [ ] Containers
+- [ ] Kubernetes
+- [ ] Redes de containers
+- [ ] Reverse Proxy
+- [ ] Servidores Web
+- [ ] Nginx
+- [ ] Apache
+- [ ] IIS
+- [ ] Cloud Computing
+- [ ] AWS
+- [ ] Azure
+- [ ] Google Cloud
+- [ ] IAM
+- [ ] Segurança em ambientes cloud
+
+# 4. Programação e Desenvolvimento de Software
+
+## 4.1. Fundamentos de programação
+- [ ] Lógica de programação
+- [ ] Algoritmos
+- [ ] Estruturas de dados
+- [ ] Complexidade algorítmica (Big O)
+- [ ] Programação estruturada
+- [ ] Programação orientada a objetos
+- [ ] Programação funcional
+- [ ] Tratamento de exceções
+- [ ] Manipulação de arquivos
+- [ ] Concorrência
+- [ ] Paralelismo
+- [ ] Assincronismo
+- [ ] Gerenciamento de memória
+- [ ] Garbage Collector
+- [ ] Manipulação de buffers
+- [ ] Ponteiros e referências
+
+## 4.2. Linguagens de programação
+- [ ] C#
+- [ ] Python
+- [ ] JavaScript
+- [ ] TypeScript
+- [ ] SQL
+- [ ] Bash
+- [ ] PowerShell
+- [ ] Java
+- [ ] C e C++
+- [ ] Go
+
+## 4.3. C# e .NET
+- [ ] CLR
+- [ ] IL e JIT
+- [ ] Garbage Collector
+- [ ] Reflection
+- [ ] Delegates
+- [ ] Events
+- [ ] Generics
+- [ ] LINQ
+- [ ] Async/Await
+- [ ] Tasks
+- [ ] CancellationToken
+- [ ] Dependency Injection
+- [ ] Middleware
+- [ ] Filters
+- [ ] Attributes
+- [ ] Serialization e Deserialization
+- [ ] HttpClient
+- [ ] Memory Management
+- [ ] Exception Handling
+- [ ] ASP.NET Core
+- [ ] Minimal APIs
+- [ ] Controllers
+- [ ] Entity Framework Core
+- [ ] Authentication e Authorization
+- [ ] Data Protection
+
+## 4.4. Desenvolvimento Web
+- [ ] HTML
+- [ ] CSS
+- [ ] JavaScript
+- [ ] TypeScript
+- [ ] DOM
+- [ ] Fetch API
+- [ ] HTTP Requests
+- [ ] HTTP Responses
+- [ ] Headers
+- [ ] Cookies
+- [ ] LocalStorage
+- [ ] SessionStorage
+- [ ] CORS
+- [ ] CSP
+- [ ] Same-Origin Policy
+- [ ] WebSockets
+- [ ] Service Workers
+- [ ] SSR
+- [ ] CSR
+- [ ] SSG
+- [ ] React
+- [ ] Next.js
+- [ ] Angular
+
+# 5. Arquitetura e Engenharia de Software
+
+- [ ] Arquitetura em camadas
+- [ ] Clean Architecture
+- [ ] Domain-Driven Design (DDD)
+- [ ] MVC
+- [ ] MVVM
+- [ ] Microservices
+- [ ] Monólitos
+- [ ] API Gateway
+- [ ] REST
+- [ ] GraphQL
+- [ ] gRPC
+- [ ] Event-Driven Architecture
+- [ ] Message Brokers
+- [ ] RabbitMQ
+- [ ] Kafka
+- [ ] SOLID
+- [ ] Design Patterns
+- [ ] Injeção de dependência
+- [ ] Acoplamento e coesão
+- [ ] Refatoração
+- [ ] Versionamento de APIs
+- [ ] Gerenciamento de estado
+- [ ] Transações
+- [ ] Idempotência
+- [ ] Resiliência
+- [ ] Observabilidade
+- [ ] Logs, métricas e traces
+- [ ] Testes unitários
+- [ ] Testes de integração
+- [ ] Testes de carga
+- [ ] Testes de segurança
+
+# 6. Bancos de Dados
+
+## 6.1. Bancos relacionais
+- [ ] Modelagem relacional
+- [ ] Entidades e relacionamentos
+- [ ] Normalização
+- [ ] Desnormalização
+- [ ] Chaves primárias e estrangeiras
+- [ ] Índices
+- [ ] Views
+- [ ] Stored Procedures
+- [ ] Triggers
+- [ ] Transactions
+- [ ] ACID
+- [ ] Isolation Levels
+- [ ] Deadlocks
+- [ ] Locks
+- [ ] Query Execution Plan
+- [ ] Otimização de consultas
+- [ ] SQL Injection
+- [ ] Controle de permissões
+- [ ] Backup e Restore
+
+## 6.2. Bancos não relacionais
+- [ ] Document Databases
+- [ ] Key-Value Databases
+- [ ] Graph Databases
+- [ ] Column-Family Databases
+- [ ] Redis
+- [ ] MongoDB
+- [ ] Cassandra
+- [ ] Neo4j
+- [ ] Consistência eventual
+- [ ] CAP Theorem
+- [ ] Replicação
+- [ ] Sharding
+
+## 6.3. Segurança de bancos
+- [ ] SQL Injection
+- [ ] NoSQL Injection
+- [ ] Broken Access Control
+- [ ] Escalada de privilégios
+- [ ] Exposição de dados
+- [ ] Credenciais armazenadas incorretamente
+- [ ] Criptografia em repouso
+- [ ] Criptografia em trânsito
+- [ ] Auditoria
+- [ ] Princípio do menor privilégio
+
+# 7. Segurança de Aplicações (AppSec)
+
+## 7.1. OWASP Top 10
+- [ ] Broken Access Control
+- [ ] Cryptographic Failures
+- [ ] Injection
+- [ ] Insecure Design
+- [ ] Security Misconfiguration
+- [ ] Vulnerable and Outdated Components
+- [ ] Identification and Authentication Failures
+- [ ] Software and Data Integrity Failures
+- [ ] Security Logging and Monitoring Failures
+- [ ] Mishandling of Exceptional Conditions
+
+## 7.2. Vulnerabilidades Web
+- [ ] SQL Injection
+- [ ] NoSQL Injection
+- [ ] Cross-Site Scripting (XSS)
+- [ ] Cross-Site Request Forgery (CSRF)
+- [ ] Server-Side Request Forgery (SSRF)
+- [ ] Server-Side Template Injection (SSTI)
+- [ ] Local File Inclusion (LFI)
+- [ ] Remote File Inclusion (RFI)
+- [ ] Path Traversal
+- [ ] Open Redirect
+- [ ] Clickjacking
+- [ ] HTTP Request Smuggling
+- [ ] Insecure Deserialization
+- [ ] Race Conditions
+- [ ] Business Logic Flaws
+- [ ] Mass Assignment
+- [ ] Prototype Pollution
+- [ ] ReDoS
+
+## 7.3. Autenticação e autorização
+- [ ] Authentication
+- [ ] Authorization
+- [ ] OAuth 2.0
+- [ ] OpenID Connect
+- [ ] JWT
+- [ ] Refresh Tokens
+- [ ] Access Tokens
+- [ ] Session Management
+- [ ] Password Hashing
+- [ ] Salt
+- [ ] MFA
+- [ ] Brute Force
+- [ ] Credential Stuffing
+- [ ] Account Takeover
+- [ ] Broken Authentication
+- [ ] RBAC
+- [ ] ABAC
+
+# 8. Segurança de APIs
+
+- [ ] REST API Security
+- [ ] GraphQL Security
+- [ ] API Authentication
+- [ ] API Authorization
+- [ ] JWT Security
+- [ ] OAuth Security
+- [ ] Rate Limiting
+- [ ] Input Validation
+- [ ] Output Encoding
+- [ ] Request Validation
+- [ ] Mass Assignment
+- [ ] BOLA/IDOR
+- [ ] BFLA
+- [ ] Excessive Data Exposure
+- [ ] SSRF em APIs
+- [ ] API Enumeration
+- [ ] API Versioning
+- [ ] API Gateway Security
+- [ ] OpenAPI/Swagger Security
+- [ ] Webhook Security
+- [ ] Secrets Management
+
+# 9. Criptografia
+
+- [ ] Criptografia simétrica
+- [ ] Criptografia assimétrica
+- [ ] AES
+- [ ] RSA
+- [ ] ECC
+- [ ] SHA-256
+- [ ] SHA-3
+- [ ] HMAC
+- [ ] PBKDF2
+- [ ] bcrypt
+- [ ] Argon2
+- [ ] Salting
+- [ ] Hashing
+- [ ] Digital Signatures
+- [ ] Certificados digitais
+- [ ] PKI
+- [ ] TLS Handshake
+- [ ] Certificate Authorities
+- [ ] Perfect Forward Secrecy
+- [ ] Gestão de chaves
+- [ ] Random Number Generation
+
+# 10. Ferramentas de Cybersecurity
+
+## 10.1. Redes e reconhecimento
+- [ ] Nmap
+- [ ] Wireshark
+- [ ] Tcpdump
+- [ ] Netcat
+- [ ] Traceroute
+- [ ] Dig
+- [ ] Nslookup
+- [ ] Curl
+- [ ] OpenSSL
+
+## 10.2. Segurança Web
+- [ ] Burp Suite
+- [ ] OWASP ZAP
+- [ ] Postman
+- [ ] ffuf
+- [ ] Gobuster
+- [ ] Nikto
+
+## 10.3. Sistemas e análise
+- [ ] Metasploit Framework
+- [ ] Ghidra
+- [ ] strace
+- [ ] ltrace
+- [ ] Sysmon
+- [ ] Process Monitor
+- [ ] Autoruns
+
+## 10.4. Desenvolvimento seguro
+- [ ] SonarQube
+- [ ] Semgrep
+- [ ] Snyk
+- [ ] Dependabot
+- [ ] Trivy
+- [ ] Gitleaks
+- [ ] OWASP Dependency-Check
+
+# 11. DevSecOps
+
+- [ ] Secure SDLC
+- [ ] Shift Left Security
+- [ ] Threat Modeling
+- [ ] STRIDE
+- [ ] SAST
+- [ ] DAST
+- [ ] IAST
+- [ ] SCA
+- [ ] Container Scanning
+- [ ] Secrets Scanning
+- [ ] Code Review de segurança
+- [ ] CI/CD Security
+- [ ] GitHub Actions Security
+- [ ] Proteção de variáveis e secrets
+- [ ] Supply Chain Security
+- [ ] SBOM
+- [ ] Assinatura de artefatos
+- [ ] Segurança de dependências
+- [ ] Segurança de containers
+- [ ] Segurança de infraestrutura como código
+- [ ] Terraform Security
+
+# 12. Pentest e Análise de Vulnerabilidades
+
+- [ ] Metodologia de Pentest
+- [ ] Escopo e autorização
+- [ ] Reconhecimento passivo
+- [ ] Reconhecimento ativo
+- [ ] Enumeração
+- [ ] Mapeamento da superfície de ataque
+- [ ] Identificação de vulnerabilidades
+- [ ] Validação de vulnerabilidades
+- [ ] Análise de falsos positivos
+- [ ] Exploração controlada
+- [ ] Pós-exploração em laboratório
+- [ ] Escalada de privilégios
+- [ ] Análise de evidências
+- [ ] Relatórios técnicos
+- [ ] Classificação CVE
+- [ ] CVSS
+- [ ] CWE
+- [ ] Mitigação
+- [ ] Reteste
+- [ ] Responsible Disclosure
+
+# 13. Engenharia Reversa e Análise de Malware
+
+- [ ] Arquitetura de computadores
+- [ ] Sistemas binários e hexadecimais
+- [ ] Assembly
+- [ ] Arquitetura x86 e x64
+- [ ] Stack e Heap
+- [ ] Calling Conventions
+- [ ] Debugging
+- [ ] Static Analysis
+- [ ] Dynamic Analysis
+- [ ] PE Format
+- [ ] ELF Format
+- [ ] Buffer Overflow
+- [ ] Memory Corruption
+- [ ] Análise de malware
+- [ ] Sandboxing
+- [ ] IOC
+- [ ] YARA
+
+# 14. Governança, Normas e Metodologias
+
+- [ ] OWASP
+- [ ] MITRE ATT&CK
+- [ ] MITRE CWE
+- [ ] MITRE CVE
+- [ ] CVSS
+- [ ] NIST Cybersecurity Framework
+- [ ] NIST SP 800-53
+- [ ] ISO 27001
+- [ ] ISO 27002
+- [ ] CIS Controls
+- [ ] CIS Benchmarks
+- [ ] LGPD
+- [ ] Gestão de incidentes
+- [ ] Gestão de riscos
+- [ ] Políticas de segurança
+- [ ] Auditoria de segurança
+
+# 15. Laboratórios e Prática
+
+## 15.1. Plataformas
+- [ ] [TryHackMe](https://tryhackme.com/)
+- [ ] [Hack The Box](https://www.hackthebox.com/)
+- [ ] [PortSwigger Web Security Academy](https://portswigger.net/web-security)
+- [ ] [OWASP Juice Shop](https://owasp.org/www-project-juice-shop/)
+- [ ] [DVWA](https://github.com/digininja/DVWA)
+- [ ] [OverTheWire](https://overthewire.org/wargames/)
+
+## 15.2. Projetos práticos
+- [ ] Criar uma rede virtual isolada
+- [ ] Configurar um servidor Linux
+- [ ] Configurar um servidor Windows
+- [ ] Criar aplicações vulneráveis em laboratório
+- [ ] Identificar e corrigir vulnerabilidades em aplicações próprias
+- [ ] Analisar tráfego com Wireshark
+- [ ] Realizar varreduras autorizadas com Nmap
+- [ ] Documentar vulnerabilidades e correções
+- [ ] Implementar autenticação segura em uma API
+- [ ] Implementar mecanismos de autorização
+- [ ] Configurar SAST e SCA em um pipeline CI/CD
+- [ ] Realizar análise de segurança de um projeto próprio
