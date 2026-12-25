@@ -13,12 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-Redes/1.6-Gateways para outras redes/1.6.1 Limetes de rede.md",
+                "file": "2-Linux/2.1 Arquitetura Linux.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "1.6.1 Limetes de rede"
+              "title": "2.1 Arquitetura Linux"
             }
           }
         ]
@@ -46,7 +49,7 @@
                 "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
-              "title": "Explorador de arquivos"
+              "title": "Files"
             }
           },
           {
@@ -180,26 +183,32 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "switcher:Abrir a troca rápida": false,
-      "graph:Abrir visualização em gráfico": false,
-      "canvas:Criar novo canvas": false,
-      "daily-notes:Abrir a nota de hoje": false,
-      "templates:Inserir modelo": false,
-      "command-palette:Abrir paleta de comandos": false,
-      "bases:Criar nova base": false
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
     }
   },
   "active": "fd8bd547f36b3af6",
   "lastOpenFiles": [
-    "2-Comandos Linux Cyber/Comandos.md",
+    "2-Linux/Comandos.md",
+    "2-Linux/2.1 Arquitetura Linux.md",
+    "Linux/Untitled",
+    "5-Banco de dados/Analise no banco.md",
+    "4-Ferramentas/Ferramentas de redes.md",
+    "5-Banco de dados",
+    "4-Ferramentas",
+    "1-Redes/1.6-Gateways para outras redes/1.6.1 Limetes de rede.md",
     "Arquivos temporarios.md",
     "3-Principios cyber/3.2 Habilidades de Pesquisa.md",
     "3-Principios cyber/3.1 O que fazer em um ataque.md",
     "3-Principios cyber",
-    "1-Redes/1.6-Gateways para outras redes/1.6.1 Limetes de rede.md",
     "1-Redes/1.6-Gateways para outras redes",
     "1-Redes/1.3-IPv4 Segmentos de Redes/1.3.3 Enderecamento classful legado.md",
-    "2-Comandos Linux Cyber",
+    "2-Linux",
     "1-Redes/1.3-IPv4 Segmentos de Redes/1.3.2 Tipos de Rede.md",
     "1-Redes/1.5-Enderecamento dinamico com DHCP/1.5.1 Enderecamento estatico e dinamico.md",
     "1-Redes/1.3-IPv4 Segmentos de Redes/1.3.1 Casts.md",
@@ -215,10 +224,7 @@
     "1-Redes/1.1-Protocolos de Redes/1.1.1 TCP-IP Model.md",
     "1-Redes/1.2-Camada de Acesso/1.2.1 Encapsulamento e o quadro Enthernet.md",
     "1-Redes/1.2-Camada de Acesso/1.2.2 Camadas de Acesso.md",
-    "1-Redes/1.3-IPv4 Segmentos de Redes",
-    "1-Redes/1.3-Finalidade de um IPv4",
     "1-Redes/1.2-Camada de Acesso/1.2.2 Encapsulamento.md",
-    "1-Redes/1.2-Camada de Acesso",
     "1-Redes/1.2 Camadas de acesso.md",
     "create a link.md",
     "Welcome.md"
